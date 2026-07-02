@@ -1,0 +1,118 @@
+.quote-card {
+  width: 100%;
+  max-width: 750px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 60px 50px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+  animation: fadeIn 0.35s ease;
+}
+
+.quote-icon {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-title {
+  margin-top: 25px;
+  font-size: 42px;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.quote-text {
+  margin-top: 35px;
+  font-size: 28px;
+  line-height: 1.7;
+  color: #334155;
+  font-style: italic;
+}
+
+.quote-author {
+  margin-top: 25px;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.new-quote-btn {
+  margin-top: 40px;
+  height: 55px;
+  padding: 0 32px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.new-quote-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+.new-quote-btn:active {
+  transform: scale(0.98);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .quote-card {
+    padding: 35px 25px;
+    border-radius: 20px;
+  }
+
+  .quote-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .quote-title {
+    font-size: 32px;
+  }
+
+  .quote-text {
+    font-size: 22px;
+  }
+
+  .quote-author {
+    font-size: 18px;
+  }
+
+  .new-quote-btn {
+    width: 100%;
+    font-size: 16px;
+  }
+}

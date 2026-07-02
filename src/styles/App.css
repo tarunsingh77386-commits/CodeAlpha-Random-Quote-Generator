@@ -1,0 +1,13 @@
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
