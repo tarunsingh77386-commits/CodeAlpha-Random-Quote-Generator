@@ -100,7 +100,7 @@ GitHub: https://github.com/tarunsingh77386-commits
 
 ## 📚 Internship
 
-Project developed as part of the **CodeAlpha App Development Internship**.
+This project was developed during the **CodeAlpha Full Stack Development Internship** as part of the assigned development tasks.
 
 ---
 
