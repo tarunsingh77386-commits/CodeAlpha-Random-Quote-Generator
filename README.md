@@ -1,16 +1,109 @@
-# React + Vite
+# 💬 CodeAlpha Random Quote Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Random Quote Generator** built using **React.js**.  
+The application displays inspirational quotes along with their authors and generates a new random quote every time the user clicks the **New Quote** button or opens the application.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🎲 Displays a random quote on application startup
+- 🔄 Generate a new random quote with one click
+- ✍️ Displays quote text and author name clearly
+- 🎨 Clean, modern and responsive user interface
+- ⚡ Fast performance using React and Vite
+- 🧩 Reusable React components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6)
+- Vite
+- CSS3
+- Lucide React
+
+---
+
+## 📁 Project Structure
+
+```text
+src
+│
+├── components
+│   └── QuoteCard.jsx
+│
+├── data
+│   └── quotes.js
+│
+├── styles
+│   ├── App.css
+│   └── QuoteCard.css
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/tarunsingh77386-commits/CodeAlpha-Random-Quote-Generator.git
+```
+
+Go to project folder
+
+```bash
+cd CodeAlpha-Random-Quote-Generator
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Application Features
+
+- Random Inspirational Quotes
+- Quote Author Display
+- New Quote Generator
+- Responsive Design
+- Modern Card Layout
+- Clean User Interface
+
+---
+
+## 👨‍💻 Author
+
+**Tarun Kumar**
+
+MCA Student  
+Full Stack Web Developer
+
+GitHub: https://github.com/tarunsingh77386-commits
+
+---
+
+## 📚 Internship
+
+Project developed as part of the **CodeAlpha App Development Internship**.
+
+---
+
+## 📄 License
+
+This project is developed for educational and internship purposes.
